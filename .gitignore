@@ -1,0 +1,27 @@
+# Generated artifacts — recreated by parser.py and converter.py
+parsed_workflows/
+output/
+
+# Source data files (enterprise Informatica exports)
+*.xml
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Secrets — never commit API keys
+.env
+*.env
